@@ -1,0 +1,74 @@
+.friend-list {
+
+  padding: 16px;
+  background-color: #fff;
+   max-width: 370px; 
+  margin: 10px auto;
+}
+
+
+.friend-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.friend-list-header h3 {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.find-friends {
+  color: #1877f2;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+
+.friends-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.friend-card {
+  text-align: center;
+}
+
+.friend-card img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.friend-card p {
+  margin-top: 5px;
+  font-size: 10px;
+  color: black;
+}
+
+
+.see-all-friends {
+  text-align: center;
+  font-size: 13px;
+  font-weight: bold;
+  margin-left: -3px;
+   display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 9px;
+  padding-left: 3px;
+  padding-right: 3px;
+  border-radius: 15px;
+  border: none;
+  background: #dcddde;
+  color: #363737;
+  cursor: pointer;
+  transition:  0.3s ease;
+}
+
+.see-all-friends:hover {
+  background: #9bcafa;
+}

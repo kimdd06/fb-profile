@@ -1,0 +1,56 @@
+.profile-whole {
+  padding: 18px;
+  background-color: #fff;         
+  color: black;
+ margin-top: 1  px;
+   max-width: 380px;
+  margin: 5px auto; 
+  border-radius:5px ;
+    border: 1px solid #ffffff;
+ 
+  max-width: 350px;            
+}
+
+.details-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 0px;
+  padding-bottom: 8px; 
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;                 
+  color: #000;
+ 
+}
+
+.detail-item:last-child {
+  border-bottom: none;         
+}
+
+.detail-item .icon {
+  margin-right: 8px;
+  font-size: 18px;                
+}
+
+.edit-public {
+  display: block;
+  width: 105%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 15px;
+  border: none;
+  background: #c1defb;
+  color: #3886ed;
+  font-weight: bold;
+  cursor: pointer;
+  transition:  0.3s ease;
+  margin-left: -8px;
+  margin-bottom: -3px;
+}
+
+.edit-public:hover {
+  background: #9bcafa;
+}

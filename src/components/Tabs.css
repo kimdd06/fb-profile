@@ -1,0 +1,38 @@
+
+.profile-tabs {
+  justify-content: space-around;
+  background: #ffffff;  
+  padding: 4px;
+  border: 1px solid #ffffff;
+   max-width: 360px;  
+  margin: 10px auto;
+  border-radius: 5px;
+ 
+ margin-top: 1px;
+}
+
+
+.tab {
+  margin: none;
+
+  border: none;
+  border-radius: 15px;
+  background: transparent;
+  font-size: 14px;
+  font-weight: bold;
+  color: #7a7b7c;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+
+.tab.active {
+  background: #c1defb;
+  color: #3886ed;
+  
+}
+
+
+.tab:hover {
+  background: #b4d3fb;
+}

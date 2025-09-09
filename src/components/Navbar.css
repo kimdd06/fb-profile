@@ -1,0 +1,36 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 10px 15px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+     max-width: 370px; 
+  margin: 10px auto; 
+  top: 0;
+  z-index: 10;
+}
+
+.navbar-center {
+  display: flex;
+   white-space: nowrap;
+  align-items: normal;
+  gap: 5px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  padding-left: 115px;
+    padding-right: 111px;
+    padding-top: 0;
+    padding-bottom: 0 ;
+}
+
+.username {
+  color: #000;
+}
+
+.icon {
+  font-size: 1.2rem;
+  color: #333;
+  cursor: pointer;
+}
